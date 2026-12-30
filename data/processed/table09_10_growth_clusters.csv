@@ -1,0 +1,340 @@
+geo_id,name,district,province,growth,cluster
+LK1103,Colombo,Colombo,Western,3.93,Not significant
+LK1106,Kolonnawa,Colombo,Western,2.05,Not significant
+LK1109,Kaduwela,Colombo,Western,5.61,Not significant
+LK1112,Homagama,Colombo,Western,3.65,Not significant
+LK1115,Seethawaka,Colombo,Western,2.55,Not significant
+LK1118,Padukka,Colombo,Western,5.94,Not significant
+LK1121,Maharagama,Colombo,Western,7.0,Not significant
+LK1124,Sri Jayawardanapura Kotte,Colombo,Western,4.81,Not significant
+LK1127,Thimbirigasyaya,Colombo,Western,4.2,Not significant
+LK1130,Dehiwala,Colombo,Western,3.64,Not significant
+LK1131,Ratmalana,Colombo,Western,2.45,Not significant
+LK1133,Moratuwa,Colombo,Western,3.58,Not significant
+LK1136,Kesbewa,Colombo,Western,5.92,Not significant
+LK1203,Negombo,Gampaha,Western,8.1,Not significant
+LK1206,Katana,Gampaha,Western,1.82,Not significant
+LK1209,Divulapitiya,Gampaha,Western,3.01,Not significant
+LK1212,Mirigama,Gampaha,Western,2.45,Not significant
+LK1215,Minuwangoda,Gampaha,Western,3.96,Not significant
+LK1218,Wattala,Gampaha,Western,2.35,Not significant
+LK1221,Ja Ela,Gampaha,Western,4.57,Not significant
+LK1224,Gampaha,Gampaha,Western,2.31,Not significant
+LK1227,Attanagalla,Gampaha,Western,2.45,Not significant
+LK1230,Dompe,Gampaha,Western,0.42,Not significant
+LK1233,Mahara,Gampaha,Western,1.95,Not significant
+LK1236,Kelaniya,Gampaha,Western,4.62,Not significant
+LK1239,Biyagama,Gampaha,Western,-2.56,Not significant
+LK1303,Panadura,Kalutara,Western,3.77,Not significant
+LK1306,Bandaragama,Kalutara,Western,1.36,Not significant
+LK1309,Horana,Kalutara,Western,4.65,Not significant
+LK1310,Ingiriya,Kalutara,Western,1.63,Not significant
+LK1312,Bulathsinhala,Kalutara,Western,-1.37,Not significant
+LK1315,Madurawala,Kalutara,Western,1.27,Not significant
+LK1318,Millaniya,Kalutara,Western,4.5,Not significant
+LK1321,Kalutara,Kalutara,Western,4.56,Not significant
+LK1324,Beruwala,Kalutara,Western,5.8,Not significant
+LK1327,Dodangoda,Kalutara,Western,1.87,Not significant
+LK1330,Matugama,Kalutara,Western,3.85,Not significant
+LK1333,Agalawatta,Kalutara,Western,5.16,Not significant
+LK1336,Palindanuwara,Kalutara,Western,1.07,Not significant
+LK1339,Walallawita,Kalutara,Western,0.26,Not significant
+LK2103,Tumpane,Kandy,Central,0.48,Not significant
+LK2106,Poojapitiya,Kandy,Central,1.06,Not significant
+LK2109,Akurana,Kandy,Central,8.49,Not significant
+LK2112,Pathadumbara,Kandy,Central,7.42,Not significant
+LK2115,Panvila,Kandy,Central,-0.84,"Slow growth, fast neighbours"
+LK2118,Ududumbara,Kandy,Central,-0.14,Not significant
+LK2121,Minipe,Kandy,Central,1.77,Not significant
+LK2124,Medadumbara,Kandy,Central,0.49,Not significant
+LK2127,Kundasale,Kandy,Central,4.43,Not significant
+LK2130,Gangawata Korale,Kandy,Central,6.24,Not significant
+LK2133,Harispattuwa,Kandy,Central,2.65,Not significant
+LK2134,Hatharaliyadda,Kandy,Central,2.11,Not significant
+LK2136,Yatinuwara,Kandy,Central,11.15,Not significant
+LK2139,Udunuwara,Kandy,Central,6.52,Not significant
+LK2142,Doluwa,Kandy,Central,1.31,Not significant
+LK2145,Pathahewaheta,Kandy,Central,2.92,Not significant
+LK2148,Deltota,Kandy,Central,-0.8,Not significant
+LK2151,Udapalatha,Kandy,Central,2.8,Not significant
+LK2154,Ganga Ihala Korale,Kandy,Central,1.89,Not significant
+LK2157,Pasbagekorale,Kandy,Central,1.51,"Slow growth, slow neighbours"
+LK2203,Galewela,Matale,Central,5.92,Not significant
+LK2206,Dambulla,Matale,Central,3.78,Not significant
+LK2209,Naula,Matale,Central,2.28,Not significant
+LK2212,Pallepola,Matale,Central,3.37,Not significant
+LK2215,Yatawatta,Matale,Central,2.62,"Slow growth, fast neighbours"
+LK2218,Matale,Matale,Central,16.23,Not significant
+LK2221,Ambanganga,Matale,Central,1.0,Not significant
+LK2224,Laggala,Matale,Central,3.44,Not significant
+LK2227,Wilgamuwa,Matale,Central,-2.19,Not significant
+LK2230,Rattota,Matale,Central,9.31,Not significant
+LK2233,Ukuwela,Matale,Central,11.65,"Fast growth, fast neighbours"
+LK2303,Kothmale East,Nuwara Eliya,Central,-3.72,Not significant
+LK2306,Hanguranketa,Nuwara Eliya,Central,-1.7,"Slow growth, slow neighbours"
+LK2309,Nildandahinna,Nuwara Eliya,Central,-0.27,"Slow growth, slow neighbours"
+LK2312,Nuwara Eliya,Nuwara Eliya,Central,3.88,"Fast growth, slow neighbours"
+LK2315,Ambagamuwa Korale,Nuwara Eliya,Central,-0.63,"Slow growth, slow neighbours"
+LK2318,Mathurata,Nuwara Eliya,Central,-1.42,"Slow growth, slow neighbours"
+LK2321,Kothmale West,Nuwara Eliya,Central,2.41,"Slow growth, slow neighbours"
+LK2324,Walapane,Nuwara Eliya,Central,-1.53,"Slow growth, slow neighbours"
+LK2327,Thalawakele,Nuwara Eliya,Central,-2.76,"Slow growth, slow neighbours"
+LK2330,Norwood,Nuwara Eliya,Central,-1.86,Not significant
+LK3103,Bentota,Galle,Southern,-0.34,Not significant
+LK3106,Balapitiya,Galle,Southern,2.62,Not significant
+LK3109,Karandeniya,Galle,Southern,2.76,Not significant
+LK3112,Elpitiya,Galle,Southern,3.14,Not significant
+LK3115,Niyagama,Galle,Southern,4.0,Not significant
+LK3118,Thawalama,Galle,Southern,-0.86,Not significant
+LK3121,Neluwa,Galle,Southern,0.0,Not significant
+LK3124,Nagoda,Galle,Southern,1.7,Not significant
+LK3127,Baddegama,Galle,Southern,0.98,Not significant
+LK3130,Welivitiya-Divitura,Galle,Southern,5.36,Not significant
+LK3133,Ambalangoda,Galle,Southern,7.05,Not significant
+LK3134,Gonapinuwala,Galle,Southern,12.33,Not significant
+LK3136,Hikkaduwa,Galle,Southern,6.68,Not significant
+LK3139,Galle 4 Gravets,Galle,Southern,5.04,Not significant
+LK3142,Bope-Poddala,Galle,Southern,6.02,Not significant
+LK3145,Akmeemana,Galle,Southern,1.56,Not significant
+LK3148,Yakkalamulla,Galle,Southern,2.57,Not significant
+LK3151,Imaduwa,Galle,Southern,13.63,Not significant
+LK3154,Habaraduwa,Galle,Southern,5.78,"Fast growth, fast neighbours"
+LK3157,Wanduramba,Galle,Southern,1.53,Not significant
+LK3160,Madampagama,Galle,Southern,4.35,"Fast growth, fast neighbours"
+LK3163,Rathgama,Galle,Southern,6.27,Not significant
+LK3203,Pitabaddara,Matara,Southern,1.06,Not significant
+LK3206,Kotapola,Matara,Southern,-0.26,"Slow growth, slow neighbours"
+LK3209,Pasgoda,Matara,Southern,-1.07,Not significant
+LK3212,Mulatiyana,Matara,Southern,3.85,Not significant
+LK3215,Athuraliya,Matara,Southern,4.02,"Fast growth, fast neighbours"
+LK3218,Akuressa,Matara,Southern,3.14,"Slow growth, fast neighbours"
+LK3221,Welipitiya,Matara,Southern,18.03,"Fast growth, fast neighbours"
+LK3224,Malimbada,Matara,Southern,22.14,"Fast growth, fast neighbours"
+LK3227,Kaburupitiya,Matara,Southern,13.72,"Fast growth, fast neighbours"
+LK3230,Hakmana,Matara,Southern,1.75,"Slow growth, fast neighbours"
+LK3233,Kirinda Puhulwella,Matara,Southern,7.93,"Fast growth, fast neighbours"
+LK3236,Thihagoda,Matara,Southern,19.61,"Fast growth, fast neighbours"
+LK3239,Weligama,Matara,Southern,7.89,"Fast growth, fast neighbours"
+LK3242,Matara Four Gravets,Matara,Southern,9.23,"Fast growth, fast neighbours"
+LK3245,Devinuwara,Matara,Southern,7.77,"Fast growth, fast neighbours"
+LK3248,Dikwella,Matara,Southern,4.96,"Fast growth, fast neighbours"
+LK3303,Sooriyawewa,Hambantota,Southern,16.36,Not significant
+LK3306,Lunugamwehera,Hambantota,Southern,-5.61,"Slow growth, fast neighbours"
+LK3309,Thissamaharama,Hambantota,Southern,4.49,Not significant
+LK3312,Hambantota,Hambantota,Southern,15.54,Not significant
+LK3315,Ambalantota,Hambantota,Southern,8.65,"Fast growth, fast neighbours"
+LK3318,Angunakolapelessa,Hambantota,Southern,16.92,Not significant
+LK3321,Weeraketiya,Hambantota,Southern,2.65,"Slow growth, fast neighbours"
+LK3324,Katuwana,Hambantota,Southern,2.17,Not significant
+LK3325,Walasmulla,Hambantota,Southern,4.0,Not significant
+LK3327,Okewela,Hambantota,Southern,5.33,Not significant
+LK3330,Beliatta,Hambantota,Southern,14.68,Not significant
+LK3333,Tangalle,Hambantota,Southern,3.4,"Slow growth, fast neighbours"
+LK4103,Islands North (Kayts),Jaffna,Northern,11.59,"Fast growth, fast neighbours"
+LK4104,Karainagar,Jaffna,Northern,5.48,"Fast growth, fast neighbours"
+LK4106,Valikamam West (Chankanai),Jaffna,Northern,12.6,"Fast growth, fast neighbours"
+LK4109,Valikamam South West (Sandilipay),Jaffna,Northern,11.3,"Fast growth, fast neighbours"
+LK4112,Valikamam North (Thllippalai),Jaffna,Northern,11.9,"Fast growth, fast neighbours"
+LK4115,Valikamam South (Uduvil),Jaffna,Northern,8.4,"Fast growth, fast neighbours"
+LK4118,Valikamam East (Kopay),Jaffna,Northern,11.74,"Fast growth, fast neighbours"
+LK4121,Vadamaradchchi South-West (Karaveddy),Jaffna,Northern,4.87,"Fast growth, fast neighbours"
+LK4124,Vadamaradchchi East,Jaffna,Northern,9.51,"Fast growth, fast neighbours"
+LK4127,Vadamaradchi North (Point Pedro),Jaffna,Northern,5.13,"Fast growth, fast neighbours"
+LK4130,Thenmaradchi (Chavakachcheri),Jaffna,Northern,15.25,"Fast growth, fast neighbours"
+LK4133,Nallur,Jaffna,Northern,13.0,"Fast growth, fast neighbours"
+LK4136,Jaffna,Jaffna,Northern,15.35,"Fast growth, fast neighbours"
+LK4139,Islands South (Velanai),Jaffna,Northern,15.76,"Fast growth, fast neighbours"
+LK4142,Delft,Jaffna,Northern,2.61,"Slow growth, fast neighbours"
+LK4203,Mannar Town,Mannar,Northern,11.55,Not significant
+LK4206,Manthai West,Mannar,Northern,1.43,Not significant
+LK4209,Madhu,Mannar,Northern,0.68,"Slow growth, slow neighbours"
+LK4212,Nanaddan,Mannar,Northern,1.68,Not significant
+LK4215,Musali,Mannar,Northern,0.45,Not significant
+LK4303,Vavuniya North,Vavuniya,Northern,-0.03,Not significant
+LK4306,Vavuniya South,Vavuniya,Northern,0.52,"Slow growth, slow neighbours"
+LK4309,Vavuniya,Vavuniya,Northern,1.29,"Slow growth, slow neighbours"
+LK4312,Vengalacheddikulam,Vavuniya,Northern,-1.44,"Slow growth, slow neighbours"
+LK4403,Thunukkai,Mullaitivu,Northern,2.0,Not significant
+LK4406,Manthai East,Mullaitivu,Northern,0.16,Not significant
+LK4409,Puthukkudiyiruppu,Mullaitivu,Northern,13.46,Not significant
+LK4412,Oddusuddan,Mullaitivu,Northern,2.07,"Slow growth, fast neighbours"
+LK4415,Maritimepattu,Mullaitivu,Northern,5.27,Not significant
+LK4418,Welioya,Mullaitivu,Northern,-0.99,"Slow growth, slow neighbours"
+LK4503,Pachchilaipalli,Kilinochchi,Northern,8.65,"Fast growth, fast neighbours"
+LK4506,Kandavalai,Kilinochchi,Northern,8.87,"Fast growth, fast neighbours"
+LK4509,Karachchi,Kilinochchi,Northern,12.64,Not significant
+LK4512,Poonakary,Kilinochchi,Northern,1.64,"Slow growth, fast neighbours"
+LK5103,Koralai Pattu North,Batticaloa,Eastern,3.84,Not significant
+LK5104,Koralai Pattu Central,Batticaloa,Eastern,4.23,Not significant
+LK5106,Koralai Pattu West,Batticaloa,Eastern,5.04,Not significant
+LK5109,Koralai Pattu,Batticaloa,Eastern,3.63,Not significant
+LK5110,Koralai Pattu South,Batticaloa,Eastern,3.06,Not significant
+LK5115,Eravur Pattu,Batticaloa,Eastern,5.25,Not significant
+LK5118,Manmunai North,Batticaloa,Eastern,3.87,Not significant
+LK5121,Manmunai West,Batticaloa,Eastern,2.74,Not significant
+LK5124,Kattankudy,Batticaloa,Eastern,7.33,Not significant
+LK5127,Manmunai Pattu,Batticaloa,Eastern,9.79,Not significant
+LK5130,Manmunai South West,Batticaloa,Eastern,2.91,Not significant
+LK5133,Porativu Pattu,Batticaloa,Eastern,4.12,Not significant
+LK5136,Manmunai South & Eruvil Pattu,Batticaloa,Eastern,7.54,"Fast growth, fast neighbours"
+LK5139,Eravur Town,Batticaloa,Eastern,10.92,Not significant
+LK5203,Dehiattakandiya,Ampara,Eastern,-0.35,Not significant
+LK5206,Padiyathalawa,Ampara,Eastern,0.12,"Slow growth, slow neighbours"
+LK5209,Mahaoya,Ampara,Eastern,0.3,Not significant
+LK5212,Uhana,Ampara,Eastern,-2.62,Not significant
+LK5215,Ampara,Ampara,Eastern,0.05,Not significant
+LK5216,Navithanveli,Ampara,Eastern,5.19,Not significant
+LK5218,Sammanthurai,Ampara,Eastern,0.14,"Slow growth, fast neighbours"
+LK5221,Kalmunai,Ampara,Eastern,8.0,"Fast growth, fast neighbours"
+LK5225,Sainthamaruthu,Ampara,Eastern,10.57,Not significant
+LK5227,Karaitivu,Ampara,Eastern,9.01,Not significant
+LK5230,Nintavur,Ampara,Eastern,7.91,Not significant
+LK5233,Addalaichenai,Ampara,Eastern,5.02,Not significant
+LK5234,Irakkamam,Ampara,Eastern,4.34,Not significant
+LK5236,Akkaraipattu,Ampara,Eastern,6.43,Not significant
+LK5239,Alayadivembu,Ampara,Eastern,3.18,Not significant
+LK5242,Damana,Ampara,Eastern,-0.18,Not significant
+LK5245,Tirukkovil,Ampara,Eastern,-0.65,Not significant
+LK5248,Pottuvil,Ampara,Eastern,4.49,Not significant
+LK5251,Lahugala,Ampara,Eastern,-0.2,Not significant
+LK5303,Padavi Sri Pura,Trincomalee,Eastern,-0.21,Not significant
+LK5306,Kuchchaweli,Trincomalee,Eastern,2.66,"Slow growth, slow neighbours"
+LK5309,Gomarankadawala,Trincomalee,Eastern,-0.04,"Slow growth, slow neighbours"
+LK5312,Morawewa,Trincomalee,Eastern,-2.51,Not significant
+LK5315,Town & Gravets,Trincomalee,Eastern,4.69,Not significant
+LK5318,Thambalagamuwa,Trincomalee,Eastern,1.55,Not significant
+LK5321,Kantale,Trincomalee,Eastern,-0.02,Not significant
+LK5324,Kinniya,Trincomalee,Eastern,11.78,Not significant
+LK5327,Muthur,Trincomalee,Eastern,4.22,Not significant
+LK5330,Seruvila,Trincomalee,Eastern,-0.01,Not significant
+LK5333,Verugal,Trincomalee,Eastern,2.68,Not significant
+LK6103,Giribawa,Kurunegala,North Western,-0.28,Not significant
+LK6106,Galgamuwa,Kurunegala,North Western,1.65,Not significant
+LK6109,Ehetuwewa,Kurunegala,North Western,-0.69,"Slow growth, slow neighbours"
+LK6112,Ambanpola,Kurunegala,North Western,0.75,Not significant
+LK6115,Kotawehera,Kurunegala,North Western,-0.27,Not significant
+LK6118,Rasnayakapura,Kurunegala,North Western,0.93,Not significant
+LK6121,Nikaweratiya,Kurunegala,North Western,3.23,"Slow growth, slow neighbours"
+LK6124,Maho,Kurunegala,North Western,-0.6,Not significant
+LK6127,Polpitigama,Kurunegala,North Western,1.41,Not significant
+LK6130,Ibbagamuwa,Kurunegala,North Western,4.47,Not significant
+LK6133,Ganewatta,Kurunegala,North Western,1.62,Not significant
+LK6136,Wariyapola,Kurunegala,North Western,0.46,Not significant
+LK6139,Kobeigane,Kurunegala,North Western,1.62,Not significant
+LK6142,Bingiriya,Kurunegala,North Western,4.66,Not significant
+LK6145,Panduwasnuwara West,Kurunegala,North Western,4.97,Not significant
+LK6148,Panduwasnuwara East,Kurunegala,North Western,2.99,Not significant
+LK6149,Bamunakotuwa,Kurunegala,North Western,-1.88,Not significant
+LK6151,Maspotha,Kurunegala,North Western,3.99,Not significant
+LK6154,Kurunegala,Kurunegala,North Western,9.46,Not significant
+LK6157,Mallawapitiya,Kurunegala,North Western,5.2,Not significant
+LK6160,Mawathagama,Kurunegala,North Western,4.99,Not significant
+LK6163,Rideegama,Kurunegala,North Western,1.29,Not significant
+LK6166,Weerabugedara,Kurunegala,North Western,7.36,Not significant
+LK6169,Kuliyapitiya East,Kurunegala,North Western,8.35,Not significant
+LK6172,Kuliyapitiya West,Kurunegala,North Western,10.34,Not significant
+LK6175,Udubaddawa,Kurunegala,North Western,3.11,Not significant
+LK6178,Pannala,Kurunegala,North Western,1.69,Not significant
+LK6181,Narammala,Kurunegala,North Western,8.43,Not significant
+LK6184,Alawwa,Kurunegala,North Western,4.85,Not significant
+LK6187,Polgahawela,Kurunegala,North Western,6.27,"Fast growth, fast neighbours"
+LK6203,Kalpitiya,Puttalam,North Western,3.15,Not significant
+LK6206,Vanathavilluwa,Puttalam,North Western,0.35,Not significant
+LK6209,Karuwalagaswewa,Puttalam,North Western,0.1,Not significant
+LK6212,Nawagattegama,Puttalam,North Western,2.51,Not significant
+LK6215,Puttalam,Puttalam,North Western,3.32,Not significant
+LK6218,Mundel,Puttalam,North Western,6.3,Not significant
+LK6221,Mahakumbukkadawala,Puttalam,North Western,2.78,Not significant
+LK6224,Anamaduwa,Puttalam,North Western,3.75,Not significant
+LK6227,Pallama,Puttalam,North Western,3.87,Not significant
+LK6230,Arachchikattuwa,Puttalam,North Western,3.04,Not significant
+LK6233,Chilaw,Puttalam,North Western,1.84,Not significant
+LK6236,Madampe,Puttalam,North Western,1.55,Not significant
+LK6239,Mahawewa,Puttalam,North Western,-0.43,Not significant
+LK6242,Nattandiya,Puttalam,North Western,2.14,Not significant
+LK6245,Wennappuwa,Puttalam,North Western,5.33,Not significant
+LK6248,Dankotuwa,Puttalam,North Western,3.9,Not significant
+LK7103,Padaviya,Anuradhapura,North Central,-0.34,"Slow growth, slow neighbours"
+LK7106,Kebithigollewa,Anuradhapura,North Central,-0.08,"Slow growth, slow neighbours"
+LK7109,Medawachchiya,Anuradhapura,North Central,-0.25,Not significant
+LK7112,Mahawilachchiya,Anuradhapura,North Central,0.17,"Slow growth, slow neighbours"
+LK7115,Nuwaragam Palatha Central,Anuradhapura,North Central,5.0,Not significant
+LK7118,Rambewa,Anuradhapura,North Central,-0.84,Not significant
+LK7121,Kahatagasdigiliya,Anuradhapura,North Central,0.83,"Slow growth, slow neighbours"
+LK7124,Horowpathana,Anuradhapura,North Central,0.14,"Slow growth, slow neighbours"
+LK7127,Galenbidunuwewa,Anuradhapura,North Central,0.17,Not significant
+LK7130,Mihinthale,Anuradhapura,North Central,2.72,Not significant
+LK7133,Nuwaragam Palatha East,Anuradhapura,North Central,3.97,Not significant
+LK7136,Nachchaduwa,Anuradhapura,North Central,2.48,Not significant
+LK7139,Nochchiyagama,Anuradhapura,North Central,-0.4,"Slow growth, slow neighbours"
+LK7142,Rajanganaya,Anuradhapura,North Central,-0.68,Not significant
+LK7145,Thambuththegama,Anuradhapura,North Central,7.7,"Fast growth, slow neighbours"
+LK7148,Thalawa,Anuradhapura,North Central,1.08,Not significant
+LK7151,Thirappane,Anuradhapura,North Central,-0.75,Not significant
+LK7154,Kekirawa,Anuradhapura,North Central,1.01,"Slow growth, slow neighbours"
+LK7157,Palugaswewa,Anuradhapura,North Central,3.11,"Slow growth, slow neighbours"
+LK7160,Ipalogama,Anuradhapura,North Central,-4.58,"Slow growth, slow neighbours"
+LK7163,Galnewa,Anuradhapura,North Central,0.8,"Slow growth, slow neighbours"
+LK7166,Palagala,Anuradhapura,North Central,0.15,Not significant
+LK7203,Higurakgoda,Polonnaruwa,North Central,-1.33,Not significant
+LK7206,Medirigiriya,Polonnaruwa,North Central,0.7,Not significant
+LK7209,Lankapura,Polonnaruwa,North Central,1.71,Not significant
+LK7210,Welikanda,Polonnaruwa,North Central,4.51,Not significant
+LK7212,Dimbulagala,Polonnaruwa,North Central,2.7,Not significant
+LK7215,Thamankaduwa,Polonnaruwa,North Central,7.97,"Fast growth, slow neighbours"
+LK7218,Elahera,Polonnaruwa,North Central,-2.15,Not significant
+LK8103,Mahiyanganaya,Badulla,Uva,3.78,"Fast growth, slow neighbours"
+LK8106,Rideemaliyadda,Badulla,Uva,0.36,Not significant
+LK8109,Meegahakiula,Badulla,Uva,0.83,"Slow growth, slow neighbours"
+LK8112,Kandeketiya,Badulla,Uva,1.53,"Slow growth, slow neighbours"
+LK8115,Soranathota,Badulla,Uva,-1.11,Not significant
+LK8118,Passara,Badulla,Uva,0.98,Not significant
+LK8119,Lunugala,Badulla,Uva,-0.51,"Slow growth, slow neighbours"
+LK8121,Badulla,Badulla,Uva,3.81,Not significant
+LK8124,Hali-Ela,Badulla,Uva,1.52,Not significant
+LK8127,Uvaparanagama,Badulla,Uva,-0.49,Not significant
+LK8130,Welimada,Badulla,Uva,3.45,Not significant
+LK8133,Bandarawela,Badulla,Uva,6.74,Not significant
+LK8136,Ella,Badulla,Uva,6.01,Not significant
+LK8139,Haputale,Badulla,Uva,1.39,Not significant
+LK8142,Haldummulla,Badulla,Uva,0.15,Not significant
+LK8203,Bibile,Monaragala,Uva,0.53,"Slow growth, slow neighbours"
+LK8206,Madulla,Monaragala,Uva,-0.1,"Slow growth, slow neighbours"
+LK8209,Medagama,Monaragala,Uva,-0.28,Not significant
+LK8212,Siyambalanduwa,Monaragala,Uva,0.75,Not significant
+LK8215,Monaragala,Monaragala,Uva,3.67,"Fast growth, slow neighbours"
+LK8218,Badalkumbura,Monaragala,Uva,1.18,Not significant
+LK8221,Wellawaya,Monaragala,Uva,1.43,Not significant
+LK8224,Buttala,Monaragala,Uva,-1.08,Not significant
+LK8227,Katharagama,Monaragala,Uva,3.11,"Slow growth, slow neighbours"
+LK8230,Thanamalwila,Monaragala,Uva,0.1,Not significant
+LK8233,Sevanagala,Monaragala,Uva,0.94,"Slow growth, fast neighbours"
+LK9103,Eheliyagoda,Ratnapura,Sabaragamuwa,3.75,Not significant
+LK9106,Kuruvita,Ratnapura,Sabaragamuwa,1.81,Not significant
+LK9109,Kiriella,Ratnapura,Sabaragamuwa,1.58,"Slow growth, slow neighbours"
+LK9112,Ratnapura,Ratnapura,Sabaragamuwa,7.05,"Fast growth, slow neighbours"
+LK9115,Imbulpe,Ratnapura,Sabaragamuwa,-0.85,"Slow growth, slow neighbours"
+LK9118,Balangoda,Ratnapura,Sabaragamuwa,2.24,"Slow growth, slow neighbours"
+LK9121,Opanayake,Ratnapura,Sabaragamuwa,1.85,"Slow growth, slow neighbours"
+LK9124,Pelmadulla,Ratnapura,Sabaragamuwa,0.41,"Slow growth, slow neighbours"
+LK9127,Elapatha,Ratnapura,Sabaragamuwa,-0.82,"Slow growth, slow neighbours"
+LK9130,Ayagama,Ratnapura,Sabaragamuwa,-2.56,"Slow growth, slow neighbours"
+LK9133,Kalawana,Ratnapura,Sabaragamuwa,-0.04,"Slow growth, slow neighbours"
+LK9136,Nivithigala,Ratnapura,Sabaragamuwa,-3.25,Not significant
+LK9139,Kahawattha,Ratnapura,Sabaragamuwa,-2.5,"Slow growth, slow neighbours"
+LK9142,Godakawela,Ratnapura,Sabaragamuwa,1.52,"Slow growth, slow neighbours"
+LK9145,Weligepola,Ratnapura,Sabaragamuwa,-0.01,Not significant
+LK9148,Embilipitiya,Ratnapura,Sabaragamuwa,8.14,Not significant
+LK9151,Kolonna,Ratnapura,Sabaragamuwa,0.79,Not significant
+LK9154,Kalthota,Ratnapura,Sabaragamuwa,2.0,"Slow growth, slow neighbours"
+LK9203,Rambukkana,Kegalle,Sabaragamuwa,8.02,Not significant
+LK9206,Mawanella,Kegalle,Sabaragamuwa,3.35,Not significant
+LK9209,Aranayake,Kegalle,Sabaragamuwa,-1.53,"Slow growth, slow neighbours"
+LK9212,Kegalle,Kegalle,Sabaragamuwa,1.44,"Slow growth, slow neighbours"
+LK9215,Galigamuwa,Kegalle,Sabaragamuwa,-10.53,"Slow growth, slow neighbours"
+LK9218,Warakapola,Kegalle,Sabaragamuwa,-2.51,"Slow growth, slow neighbours"
+LK9221,Ruwanwella,Kegalle,Sabaragamuwa,-0.99,"Slow growth, slow neighbours"
+LK9224,Bulathkohipitiya,Kegalle,Sabaragamuwa,-6.12,"Slow growth, slow neighbours"
+LK9227,Yatiyantota,Kegalle,Sabaragamuwa,-2.05,"Slow growth, slow neighbours"
+LK9230,Dehiowita,Kegalle,Sabaragamuwa,1.1,Not significant
+LK9233,Deraniyagala,Kegalle,Sabaragamuwa,0.73,Not significant

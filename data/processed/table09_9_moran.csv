@@ -1,0 +1,10 @@
+method,variable,Moran's I,p
+"log(light), floor","light, 2012–14",0.645,0.001
+"log(light), floor","light, 2019–21",0.642,0.001
+"log(light), floor",growth,0.314,0.001
+log(light + 0.05),"light, 2012–14",0.73,0.001
+log(light + 0.05),"light, 2019–21",0.713,0.001
+log(light + 0.05),growth,0.428,0.001
+asinh(total light),"light, 2012–14",0.505,0.001
+asinh(total light),"light, 2019–21",0.491,0.001
+asinh(total light),growth,0.293,0.001
